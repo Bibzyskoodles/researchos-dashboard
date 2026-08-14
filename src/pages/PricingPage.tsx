@@ -15,9 +15,6 @@ const SALES = "mailto:bibilade@intelligencyai.com.ng";
 // backend started bounding AI spend directly (free_tier.py) instead of using
 // this count as a proxy for the bill.
 const FREE_SUBMISSIONS = 500;
-// Mirrors free_tier.FREE_AI_SUBMISSIONS. The count above is what may be
-// verified; this is how much of it gets the checks that cost us money.
-const FREE_AI_SUBMISSIONS = 25;
 
 const LABEL: React.CSSProperties = { fontSize: 10.5, fontWeight: 700, color: "#9CA3AF", textTransform: "uppercase", letterSpacing: 0.8 };
 
@@ -540,7 +537,7 @@ export default function PricingPage() {
                 <span style={{ fontSize: 10.5, fontWeight: 700, color: BLUE, background: "#EFF5FF", borderRadius: 20, padding: "3px 9px", textTransform: "uppercase", letterSpacing: 0.6 }}>No card required</span>
               </div>
               <div style={{ fontSize: 13.5, color: "#4B5563", lineHeight: 1.6 }}>
-                {FREE_SUBMISSIONS} verifications, and nothing expires. Location, impossible travel, duration, duplicates, submission bursts and answer quality run on every one. The AI checks — fake photos, staged audio, contradictions — run on your first {FREE_AI_SUBMISSIONS}. Certificates, shared report links and the analysis export come with a paid plan.
+                {FREE_SUBMISSIONS} verifications, and nothing expires. Location, impossible travel, duration, duplicates, submission bursts and answer quality run on every one. Advanced AI checks (fake photos, staged audio, contradictions), certificates, shared report links and analysis exports come with a paid plan.
               </div>
             </div>
             <Link to="/register" style={{ textAlign: "center", padding: "12px 22px", borderRadius: 10, background: BLUE, color: "white", fontSize: 14, fontWeight: 700, textDecoration: "none", whiteSpace: "nowrap" }}>

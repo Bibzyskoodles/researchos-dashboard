@@ -503,7 +503,7 @@ function Result({ answers, rec, onEdit }: {
                 <input value={name} onChange={e => setName(e.target.value)} placeholder="Your name" style={input} />
                 <input value={org} onChange={e => setOrg(e.target.value)} placeholder="Organisation" style={input} />
               </div>
-              <input value={email} onChange={e => setEmail(e.target.value)} placeholder="Work email" type="email"
+              <input value={email} onChange={e => setEmail(e.target.value)} placeholder="Email address" type="email"
                      style={{ ...input, marginBottom: 12 }} />
               {error && <div style={{ fontSize: 12.5, color: '#DC2626', marginBottom: 10 }}>{error}</div>}
               <button onClick={send} disabled={state === 'sending'}
